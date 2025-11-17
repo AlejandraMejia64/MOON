@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  
+  <head>
+    
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>MOON - Comprar</title>
+    
+    <link rel="stylesheet" href="css/estilos.css" />
+    
+  </head>
+  
+  <body>
+    
+    <header>
+      
+      <nav>
+        
+        <div class="logo-animado">
+          
+          <a href="index.html" class="logo-text">MOON<span>.</span></a> 
+          
+          <img src="images/Moon.jpg" alt="Logo Búho MOON" class="logo-buho" /> 
+          
+        </div>
+        
+        <ul class="nav-links">
+          
+          <li><a href="index.html">Inicio</a></li>
+          
+          <li><a href="comprar.html" class="active">Comprar</a></li>
+          
+          <li><a href="nosotros.html">Nosotros</a></li>
+          
+          <li><a href="contacto.html">Contacto</a></li>
+          
+          <li id="carrito-container">
+                        <a href="carrito.html" class="cart-icon">🛒</a> 
+                 <span id="contador-carrito">0</span> 
+          </li>
+          
+        </ul>
+        
+      </nav>
+      
+    </header>
+
+    
+    <section>
+      
+      <h2 class="section-title">Productos Disponibles</h2>
+      
+      <div class="productos" id="lista-productos">
+        
+        <div class="producto">
+                     <img src="images/luna.jpg" alt="Luna Llena" /> 
+          <h3>Luna Llena</h3>
+          
+          <p>$15.00</p>
+          
+          <button
+            class="btn-agregar"
+            data-nombre="Luna Llena"
+            data-precio="15.00"
+            data-imagen="luna.jpg">
+            Agregar al carrito 
+          </button>
+          
+        </div>
+
+        
+        <div class="producto">
+                     <img src="images/cita.jpg" alt="Cita Literaria" /> 
+
+          <h3>Cita Literaria</h3>
+          
+          <p>$12.00</p>
+          
+          <button
+            class="btn-agregar"
+            data-nombre="Cita Literaria"
+            data-precio="12.00"
+            data-imagen="cita.jpg">
+            Agregar al carrito
+          </button>
+        
+        </div>
+
+  
+        <div class="producto">
+    
+          <img src="images/minimalista.jpg" alt="Minimalista Gold" /> 
+          
+          <h3>Minimalista Gold</h3>
+          
+          <p>$18.00</p>
+          
+          <button
+            class="btn-agregar"
+            data-nombre="Minimalista Gold"
+            data-precio="18.00"
+            data-imagen="minimalista.jpg">
+            Agregar al carrito 
+          </button>
+          
+        </div>
+        
+      </div>
+    </section>
+
+    
+    <footer>
+      
+      <p>© 2025 MOON. Todos los derechos reservados.</p>
+      
+    </footer>
+
+    
+    <script src="js/script.js"></script>
+    
+  </body>
+</html>
